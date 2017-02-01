@@ -6,6 +6,7 @@ Welcome to the group19_project1 wiki!
 As a player I want to fire so I can shoot my opponent.
   Conversation: 
   Testing: Test if the User can fire or not, once ships are working test if hits register. Test if misses show up properly.
+
 2.
 **Card:**
 As a player I want to be able to place my ships so I can strategize against my opponent. 
