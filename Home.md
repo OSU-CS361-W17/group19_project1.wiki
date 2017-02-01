@@ -2,10 +2,26 @@ Welcome to the group19_project1 wiki!
 
 # Sprint #1 User Stories: #
 
-1. 
+1.
+
+**Card:**
 As a player I want to fire so I can shoot my opponent.
-  Conversation: 
-  Testing: Test if the User can fire or not, once ships are working test if hits register. Test if misses show up properly.
+
+**Conversation:** 
+"How many times can the player fire?"
+
+"The player should only be able to fire one shot per round"
+
+"Where can the player fire?"
+
+"Any location on the grid they have not already fired at"
+
+"What happens if a player fires at the same spot twice?"
+
+"They should loose their turn or be forced to choose another location to fire at."
+
+**Confirmation:**
+The user should receive a response when firing. The user should not be able to fire more than once per round. The user should not be able to fire at the same spot twice.
 
 2.
 
