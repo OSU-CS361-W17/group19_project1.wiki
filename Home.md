@@ -23,7 +23,7 @@ As a player I want to be able to place my ships so I can strategize against my o
 
 **Confirmation:**
 
-The user should be able to select a location to place a ship, and it shouldn't work if the user tries to place the ship vertically or off the edge. It should also not work if the user tries to place the ship anywhere it would overlap an already placed ship. 
+The user should be able to select a location to place a ship, and it shouldn't work if the user tries to place the ship diagonally or off the edge. It should also not work if the user tries to place the ship anywhere it would overlap an already placed ship. 
 
 3.
 
