@@ -59,6 +59,10 @@ As a user, I would like an AI opponent so that another human being is not requir
 
 "The User shall always more first"
 
+"How will the ships be placed?"
+
+"The AI will randomly place their ships into valid locations"
+
 **Confirmation:**
 After a user declares a position to fire upon, they will receive back the result of that hit as well as the AI's move and result.  The AI shouldn't perform any moves that the user would not be able to do.
 
