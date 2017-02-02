@@ -44,10 +44,24 @@ The user should be able to select a location to place a ship, and it shouldn't w
 3.
 
 **Card:**
+As a user, I would like an AI opponent so that another human being is not required in order to play the game.
 
 **Conversation:**
+"Will this be a smart AI?"
+
+"It will have a small amount of logic built into its decisions, but it won't be as smart as most humans"
+
+"Will facing an AI be the default option?"
+
+"Yes, the server will assume that you are trying to play with an AI"
+
+"Who will have the first move?"
+
+"The User shall always more first"
 
 **Confirmation:**
+After a user declares a position to fire upon, they will receive back the result of that hit as well as the AI's move and result.  The AI shouldn't perform any moves that the user would not be able to do.
+
 
 4.
 
