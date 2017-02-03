@@ -71,27 +71,27 @@ After a user declares a position to fire upon, they will receive back the result
 
 **Card:**
 
-As a user, i would like to able to play on my browser so that i do not have to download the game.
+As a user, i would like to when the game is over.
 
 
 **Conversation:**
 
-"Will i need internet?"
+"How will i know when the game is over?"
 
-"No, even though you will be playing from your browser, the game will be locally hosted."
-
-
-"Will i need to download any extra software in order to play?"
-
-"No, the tools built into your browser will handle all aspects of the game."
+"The application will determine when either players fleet has been depleted, which in turn determines that the game is over."
 
 
-"Is it fair to say that since it will be played on a browser, the application will be pretty lightweight?"
+"Will i know which one of the players won the game?"
 
-"Yes, the simplicity of our design rivals even the most efficient of battleship applications."
+"Yes, once a fleet has been terminated, the game will evaluate who has more remaining ships, which will be the winner of the match. "
+
+
+"Is there ever the possibility of a tie?"
+
+"No, because of the turn based nature of the game of battleship, one person will always destroy a fleet first. "
 
 
 **Confirmation:**
 
-The application will be a locally hosted browser application that will require no extra software downloads. It's simplistic design will allow it to be lightweight in nature. 
+The game will end once a fleet has been terminated. In order to determine a winner the application will evaluate who has more ships left, once one of the players has 0 remaining ships. Because it is a turn based game, there will never be a tie. 
 
