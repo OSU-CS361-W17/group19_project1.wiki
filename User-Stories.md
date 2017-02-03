@@ -93,5 +93,5 @@ As a user, i would like to able to play on my browser so that i do not have to d
 
 **Confirmation:**
 
-The application will be a locally hosted browser application that will require no extra software download. It's simplistic design will allow to be lightweight in nature. 
+The application will be a locally hosted browser application that will require no extra software downloads. It's simplistic design will allow it to be lightweight in nature. 
 
