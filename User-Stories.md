@@ -74,12 +74,17 @@ As a user, i would like to able to play on my browser so that i do not have to d
 
 **Conversation:**
 "Will i need internet?"
+
 "No, even though you will be playing from your browser, the game will be locally hosted."
 
+
 "Will i need to download any extra software in order to play?"
+
 "No, the tools built into your browser will handle all aspects of the game."
 
+
 "Is it fair to say that since it will be played on a browser, the application will be pretty lightweight?"
+
 "Yes, the simplicity of our design rivals even the most efficient of battleship applications."
 
 **Confirmation:**
