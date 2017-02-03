@@ -70,10 +70,18 @@ After a user declares a position to fire upon, they will receive back the result
 4.
 
 **Card:**
+As a user, i would like to able to play on my browser so that i do not have to download the game.
 
 **Conversation:**
+"Will i need internet?"
+"No, even though you will be playing from your browser, the game will be locally hosted."
+
+"Will i need to download any extra software in order to play?"
+"No, the tools built into your browser will handle all aspects of the game."
+
+"Is it fair to say that since it will be played on a browser, the application will be pretty lightweight?"
+"Yes, the simplicity of our design rivals even the most efficient of battleship applications."
 
 **Confirmation:**
-
-
+The application will be a locally hosted browser application that will require no extra software download. It's simplistic design will allow to be lightweight in nature. 
 
