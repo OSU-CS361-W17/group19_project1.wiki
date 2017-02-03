@@ -71,17 +71,17 @@ After a user declares a position to fire upon, they will receive back the result
 
 **Card:**
 
-As a user, i would like to when the game is over.
+As a user, I would like to when the game is over.
 
 
 **Conversation:**
 
-"How will i know when the game is over?"
+"How will I know when the game is over?"
 
 "The application will determine when either players fleet has been depleted, which in turn determines that the game is over."
 
 
-"Will i know which one of the players won the game?"
+"Will I know which one of the players won the game?"
 
 "Yes, once a fleet has been terminated, the game will evaluate who has more remaining ships, which will be the winner of the match. "
 
