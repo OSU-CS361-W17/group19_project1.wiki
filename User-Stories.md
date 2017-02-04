@@ -21,7 +21,7 @@ As a player I want to fire so I can shoot my opponent.
 "They should loose their turn or be forced to choose another location to fire at."
 
 **Confirmation:**
-The user should receive a response when firing. The user should not be able to fire more than once per round. The user should not be able to fire at the same spot twice.
+The user should receive a response when firing. The user should not be able to fire more than once per round. The user should not be able to fire at the same spot twice (Clarification: if the user fires at the same spot twice the AI will not fire and the shot will not be recorded again).
 
 2.
 
