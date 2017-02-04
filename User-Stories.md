@@ -71,7 +71,7 @@ After a user declares a position to fire upon, they will receive back the result
 
 **Card:**
 
-As a user, I would like to when the game is over.
+As a user, I would like to when the game is over so that I know when the game is complete.
 
 
 **Conversation:**
